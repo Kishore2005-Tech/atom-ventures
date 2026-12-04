@@ -14,7 +14,7 @@ export function AiAnalysisCard({ startup }: { startup: Startup }) {
         </div>
         {hasAnalysis ? (
           <div className="flex items-center gap-2">
-            <ScoreBadge score={startup.ai_score} />
+            
             <RiskBadge risk={startup.risk_level} />
           </div>
         ) : (

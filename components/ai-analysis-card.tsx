@@ -23,7 +23,7 @@ export function AiAnalysisCard({ startup }: { startup: Startup }) {
       </div>
 
       {hasAnalysis ? (
-        <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+        
           <div>
             <Metric label="Overall AI score" value={startup.ai_score!} />
             <Metric label="Market demand" value={startup.market_demand_score ?? 0} />

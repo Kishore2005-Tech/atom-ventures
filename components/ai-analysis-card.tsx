@@ -27,7 +27,7 @@ export function AiAnalysisCard({ startup }: { startup: Startup }) {
           <div>
             <Metric label="Overall AI score" value={startup.ai_score!} />
             <Metric label="Market demand" value={startup.market_demand_score ?? 0} />
-            
+            <Metric label="Spam probability" value={startup.spam_probability ?? 0} invert />
           </div>
           <div className="flex flex-col gap-4">
             <Section title="Recommendations for investors">

@@ -7,7 +7,7 @@ export function AiAnalysisCard({ startup }: { startup: Startup }) {
   const hasAnalysis = startup.ai_score != null
   return (
     <div className="rounded-xl border border-border bg-card p-6">
-      <div className="mb-4 flex items-center justify-between">
+      
         <div className="flex items-center gap-2">
           <BrainCircuit className="h-4 w-4" />
           <h2 className="text-sm font-semibold">AI Intelligence Engine</h2>
